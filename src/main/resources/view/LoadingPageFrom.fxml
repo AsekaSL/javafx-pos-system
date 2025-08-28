@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="mainAnchorPane" prefHeight="750.0" prefWidth="1080.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.saranga.controller.LoadingPageFormController">
+   <children>
+      <ImageView fitHeight="750.0" fitWidth="1080.0" layoutY="-1.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/loadingPage/Background-Image.jpg" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="79.0" fitWidth="81.0" layoutX="500.0" layoutY="296.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../images/loadingPage/Logo.png" />
+         </image>
+      </ImageView>
+      <Label fx:id="logoName" layoutX="419.0" layoutY="370.0" text="Pointsell" textFill="WHITE">
+         <font>
+            <Font name="Poppins Bold" size="60.0" />
+         </font>
+      </Label>
+      <Circle fx:id="circleFirst" fill="#f67f20" layoutX="451.0" layoutY="698.0" opacity="0.0" radius="9.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fx:id="circleSecond" fill="#f67f20" layoutX="491.0" layoutY="698.0" opacity="0.0" radius="9.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fx:id="circleThird" fill="#f67f20" layoutX="531.0" layoutY="698.0" opacity="0.0" radius="9.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+      <Circle fx:id="circleForth" fill="#f67f20" layoutX="572.0" layoutY="698.0" opacity="0.0" radius="9.0" stroke="BLACK" strokeType="INSIDE" strokeWidth="0.0" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="maInAnorPane" prefHeight="752.0" prefWidth="275.0" styleClass="sub-cart-anchorPane" stylesheets="@../../../styles/subOrderFormStyle.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.saranga.controller.dashboard.sub.SubOrderPlaceFormController">
+   <children>
+      <Label layoutX="25.0" layoutY="29.0" text="Order #">
+         <font>
+            <Font name="Poppins Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblOrderId" layoutX="109.0" layoutY="29.0" text="25467">
+         <font>
+            <Font name="Poppins Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="226.0" layoutY="27.0" onMouseClicked="#lblCloseButton" text="X">
+         <font>
+            <Font name="Poppins Bold" size="22.0" />
+         </font>
+      </Label>
+      <AnchorPane fx:id="anchorCartItems" layoutX="13.0" layoutY="74.0" prefHeight="378.0" prefWidth="252.0" />
+      <Label layoutX="25.0" layoutY="484.0" text="Subtotal">
+         <font>
+            <Font name="Poppins Medium" size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="txtTotal" alignment="TOP_RIGHT" layoutX="120.0" layoutY="484.0" prefHeight="23.0" prefWidth="122.0" text="Rs. 6,400.00">
+         <font>
+            <Font name="Poppins Medium" size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="24.0" layoutY="516.0" text="Tax" textFill="#c1c1c1">
+         <font>
+            <Font name="Poppins Medium" size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblTax" alignment="TOP_RIGHT" layoutX="138.0" layoutY="516.0" prefHeight="23.0" prefWidth="102.0" text="Rs. 30.00" textFill="#c1c1c1">
+         <font>
+            <Font name="Poppins Medium" size="15.0" />
+         </font>
+      </Label>
+      <Label layoutX="26.0" layoutY="549.0" text="Discount" textFill="#c1c1c1">
+         <font>
+            <Font name="Poppins Medium" size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblDiscount" alignment="TOP_RIGHT" layoutX="140.0" layoutY="549.0" prefHeight="23.0" prefWidth="102.0" text="Rs. 16.00" textFill="#c1c1c1">
+         <font>
+            <Font name="Poppins Medium" size="15.0" />
+         </font>
+      </Label>
+      <Line endX="120.00003051757812" layoutX="128.0" layoutY="587.0" startX="-103.9999771118164" stroke="#c7c7c7" />
+      <Label layoutX="27.0" layoutY="600.0" text="Total">
+         <font>
+            <Font name="Poppins Medium" size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblAllTotal" alignment="TOP_RIGHT" layoutX="122.0" layoutY="600.0" prefHeight="23.0" prefWidth="122.0" text="Rs. 6,414.00">
+         <font>
+            <Font name="Poppins Medium" size="15.0" />
+         </font>
+      </Label>
+      <Button layoutX="25.0" layoutY="669.0" mnemonicParsing="false" onAction="#btnPlaceOrder" prefHeight="26.0" prefWidth="225.0" styleClass="place-order-button" text="Place Order" textFill="#fcfcfc">
+         <font>
+            <Font name="Poppins Medium" size="15.0" />
+         </font>
+      </Button>
+   </children>
+</AnchorPane>

@@ -1,0 +1,18 @@
+.main-AnchorPane{
+    -fx-background-color: white;
+}
+.selected-button{
+    -fx-background-color: #f67f21;
+    -fx-text-fill: white;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+.text-feild{
+    -fx-border-color: #b8b8b8;
+    -fx-background-color: white;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding:0px 0px 0px 20px;
+
+}

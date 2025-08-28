@@ -1,0 +1,30 @@
+.anthor-pane{
+    -fx-background-color: white;
+}
+.text-feild{
+    -fx-background-color: white;
+    -fx-border-color: #cfcfcf;
+    -fx-border-width: 1px;
+    -fx-border-radius: 5px;
+    -fx-background-color: 5px;
+    -fx-padding: 0px 0px 0px 20px;
+}
+.place-order{
+    -fx-background-color: #f57f20;
+    -fx-border-width: 0px;
+    -fx-border-color: transparent;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+
+.place-order:hover{
+    -fx-opacity: 0.8;
+}
+
+.total-anchor-pane{
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #cfcfcf;
+}

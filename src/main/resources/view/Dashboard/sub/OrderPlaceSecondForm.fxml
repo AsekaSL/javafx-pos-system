@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="mainAnchorPane" prefHeight="752.0" prefWidth="1001.0" styleClass="anthor-pane" stylesheets="@../../../styles/OrderSecondFormStyle.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.saranga.controller.dashboard.sub.OrderPlaceSecondFormController">
+   <children>
+      <Label layoutX="32.0" layoutY="31.0" text="Order #">
+         <font>
+            <Font name="Poppins Medium" size="18.0" />
+         </font>
+      </Label>
+      <Label layoutX="32.0" layoutY="81.0" text="Customer ID :">
+         <font>
+            <Font name="Poppins Medium" size="12.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCustomerId" layoutX="32.0" layoutY="114.0" onAction="#txtCustomerIdOnAction" prefHeight="34.0" prefWidth="256.0" promptText="Enter Customer ID" styleClass="text-feild" />
+      <Label layoutX="366.0" layoutY="80.0" text="Customer Name :">
+         <font>
+            <Font name="Poppins Medium" size="12.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCustomerName" layoutX="366.0" layoutY="113.0" prefHeight="34.0" prefWidth="256.0" promptText="Enter Name" styleClass="text-feild" />
+      <Label layoutX="689.0" layoutY="80.0" text="Gender :">
+         <font>
+            <Font name="Poppins Medium" size="12.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCustomerGender" layoutX="689.0" layoutY="113.0" prefHeight="34.0" prefWidth="256.0" promptText="Enter Gender" styleClass="text-feild" />
+      <Label layoutX="35.0" layoutY="199.0" text="City :">
+         <font>
+            <Font name="Poppins Medium" size="12.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCustomerCity" layoutX="35.0" layoutY="232.0" prefHeight="34.0" prefWidth="256.0" promptText="Enter City" styleClass="text-feild" />
+      <Label layoutX="369.0" layoutY="198.0" text="Email Address :">
+         <font>
+            <Font name="Poppins Medium" size="12.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCustomerEmail" layoutX="369.0" layoutY="231.0" prefHeight="34.0" prefWidth="256.0" promptText="Enter email address" styleClass="text-feild" />
+      <Label layoutX="692.0" layoutY="198.0" text="Phone number :">
+         <font>
+            <Font name="Poppins Medium" size="12.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtCustomerPNumber" layoutX="692.0" layoutY="231.0" prefHeight="34.0" prefWidth="256.0" promptText="Enter Phone number" styleClass="text-feild" />
+      <Label layoutX="38.0" layoutY="292.0" text="Address :">
+         <font>
+            <Font name="Poppins Medium" size="12.0" />
+         </font>
+      </Label>
+      <TextArea fx:id="txtCustomerAddress" layoutX="38.0" layoutY="322.0" prefHeight="106.0" prefWidth="910.0" promptText="Enter Address" styleClass="text-feild" />
+      <AnchorPane layoutX="626.0" layoutY="455.0" prefHeight="290.0" prefWidth="320.0" styleClass="total-anchor-pane">
+         <children>
+            <Label layoutX="26.0" layoutY="27.0" text="Subtotal">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblSubTotal" alignment="TOP_RIGHT" layoutX="199.0" layoutY="27.0" prefHeight="18.0" prefWidth="106.0" text="Rs. 9,600.00">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <Label layoutX="26.0" layoutY="90.0" text="Tax" textFill="#b4b4b4">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblTax" alignment="TOP_RIGHT" layoutX="199.0" layoutY="90.0" prefHeight="18.0" prefWidth="106.0" text="Rs.20.00" textFill="#b4b4b4">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <Label layoutX="26.0" layoutY="126.0" text="Discount" textFill="#b4b4b4">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblDiscount" alignment="TOP_RIGHT" layoutX="199.0" layoutY="126.0" prefHeight="18.0" prefWidth="106.0" text="Rs. 16.00" textFill="#b4b4b4">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <Line endX="179.79998779296875" layoutX="127.0" layoutY="167.0" startX="-100.0" stroke="#c7c7c7" />
+            <Label layoutX="27.0" layoutY="195.0" text="Total">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblTotal" alignment="TOP_RIGHT" layoutX="200.0" layoutY="195.0" prefHeight="18.0" prefWidth="106.0" text="Rs.9,604.00">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <Button layoutX="32.0" layoutY="225.0" mnemonicParsing="false" onAction="#btnPlaceOrder" prefHeight="43.0" prefWidth="266.0" styleClass="place-order" text="Place Order" textFill="WHITE">
+               <font>
+                  <Font name="Poppins Medium" size="13.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+      <AnchorPane fx:id="secondAnchorPaneItems" layoutX="38.0" layoutY="455.0" prefHeight="290.0" prefWidth="570.0" />
+      <Label fx:id="lblOrderId" layoutX="104.0" layoutY="31.0" text="245879">
+         <font>
+            <Font name="Poppins Medium" size="18.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

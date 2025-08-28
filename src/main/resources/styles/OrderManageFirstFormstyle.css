@@ -1,0 +1,20 @@
+.main-Pane{
+    -fx-background-color: white;
+}
+.order-detail-pane{
+    -fx-background-color: white;
+    -fx-border-color: #d1d1d1;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+.order-pane{
+    -fx-background-color: white;
+    -fx-border-radius: 0px 0px 10px 10px;
+    -fx-background-radius: 0px 0px 10px 10px;
+}
+.print-invoice-button{
+    -fx-background-color: #f67f21;
+    -fx-border-radius: 15px
+    /*-fx-background-radius: 15px;*/
+    -fx-cursor: hand;
+}

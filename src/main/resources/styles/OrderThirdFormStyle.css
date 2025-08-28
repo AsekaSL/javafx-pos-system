@@ -1,0 +1,9 @@
+.back-button{
+    -fx-background-color: #f57f20;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+.main-Pane{
+
+    -fx-background-color: white;
+}

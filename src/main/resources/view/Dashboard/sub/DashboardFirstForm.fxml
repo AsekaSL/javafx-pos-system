@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="752.0" prefWidth="726.0" styleClass="main-AnchorPane" stylesheets="@../../../styles/dashboardFormStyle.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.saranga.controller.dashboard.sub.DashboardFirstForm">
+   <children>
+      <Label layoutX="44.0" layoutY="27.0" text="Point">
+         <font>
+            <Font name="Poppins Medium" size="30.0" />
+         </font>
+      </Label>
+      <Label layoutX="120.0" layoutY="27.0" text="sell" textFill="#f67f21">
+         <font>
+            <Font name="Poppins Medium" size="30.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtSearchBar" layoutX="190.0" layoutY="31.0" onKeyReleased="#searchOnKeyReleased" prefHeight="35.0" prefWidth="432.0" promptText="Search Anything hear" styleClass="search-text-feild" />
+      <ImageView fitHeight="22.0" fitWidth="20.0" layoutX="571.0" layoutY="39.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/dashboard/Search_Icon_(Grey).png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="35.0" fitWidth="37.0" layoutX="657.0" layoutY="31.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../images/dashboard/notification.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="44.0" layoutY="90.0" text="Special Menu for you">
+         <font>
+            <Font name="Poppins Medium" size="18.0" />
+         </font>
+      </Label>
+      <AnchorPane fx:id="itemSubPane" layoutX="44.0" layoutY="129.0" prefHeight="624.0" prefWidth="648.0" />
+   </children>
+</AnchorPane>

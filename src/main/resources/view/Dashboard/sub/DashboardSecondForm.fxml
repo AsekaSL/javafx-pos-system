@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="anchorDashboardSecond" prefHeight="752.0" prefWidth="275.0" styleClass="main-AnchorPane" stylesheets="@../../../styles/dashboardFormStyle.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.saranga.controller.dashboard.sub.DashboardSecondForm">
+   <children>
+      <Line endX="-139.99996948242188" endY="-240.0" layoutX="140.0" layoutY="240.0" startX="-140.00001525878906" startY="523.2929077148438" stroke="#d1d1d1" />
+      <Label layoutX="138.0" layoutY="297.0" text="+" textFill="#8e8e8e">
+         <font>
+            <Font name="Poppins Light" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="98.0" layoutY="315.0" text="Add product" textFill="#8e8e8e">
+         <font>
+            <Font name="Poppins Light" size="14.0" />
+         </font>
+      </Label>
+      <Label layoutX="75.0" layoutY="333.0" text="From Special Menu" textFill="#8e8e8e">
+         <font>
+            <Font name="Poppins Light" size="14.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

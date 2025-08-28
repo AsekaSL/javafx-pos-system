@@ -1,0 +1,28 @@
+.main-AnchorPane{
+    -fx-background-color: white;
+}
+.sub-anchor-pane{
+    -fx-border-color: #a0a0a0;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+.back-button{
+    -fx-background-color: #f67f21;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+.image-upload-anchor-pane{
+    -fx-background-color: #ececec;
+    -fx-border-width: 0px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+.text-feild{
+    -fx-background-color: white;
+    -fx-border-color: #a0a0a0;
+    -fx-border-width: 1px;
+    -fx-padding: 0px 0px 0px 20px;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+}

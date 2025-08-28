@@ -1,0 +1,11 @@
+.place-order-button{
+    -fx-background-color: #f67f21;
+    -fx-border-width: 0px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+.sub-cart-anchorPane{
+    -fx-background-color: white;
+}
+

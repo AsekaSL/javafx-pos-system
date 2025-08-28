@@ -1,0 +1,71 @@
+.main-AnchorPane{
+    -fx-background-color: white;
+}
+.buttons-pane{
+    -fx-background-color: #f2f2f2;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+}
+.today-button{
+    -fx-background-color: #f57f20;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+}
+.other-button{
+    -fx-background-color: #f2f2f2;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+}
+.total-income-anchor-pane{
+    -fx-background-color: white;
+    -fx-background-radius: 10px;
+    -fx-border-radius: 10px;
+    -fx-border-width: 1px;
+    -fx-border-color: #a7a7a7;
+}
+.pie-chart .data0.chart-pie {
+     -fx-pie-color: #f57f20; /* red */
+ }
+ .pie-chart .data1.chart-pie {
+     -fx-pie-color: black; /* blue */
+ }
+ .pie-chart .data2.chart-pie {
+     -fx-pie-color: #c7c7c7; /* green */
+ }
+.linechart {
+     -fx-background-color: white;
+ }
+
+ .linechart .chart-plot-background {
+     -fx-background-color: transparent;
+ }
+
+ .linechart .chart-series-line {
+     -fx-stroke: #FF7A00;
+     -fx-stroke-width: 2px;
+     -fx-effect: dropshadow(gaussian, rgba(255,122,0,0.3), 10, 0.5, 0, 0);
+     -fx-fill: linear-gradient(from 0% 0% to 0% 100%, #FF7A0055, transparent); /* orange fill under line */
+ }
+
+ .linechart .chart-line-symbol {
+     -fx-background-color: transparent; /* hide symbols */
+     -fx-shape: "";
+ }
+
+ .linechart .chart-vertical-grid-lines,
+ .linechart .chart-horizontal-grid-lines {
+     -fx-stroke: #EEEEEE;
+     -fx-stroke-dash-array: 2 2;
+ }
+ .linechart .chart-title {
+     -fx-font-family: 'poppins';
+     -fx-font-weight: bold;
+     -fx-font-size: 16px;
+ }
+
+ .axis .axis-label {
+     -fx-text-fill: transparent;
+ }
+ .axis .tick-mark {
+     -fx-stroke: transparent;
+ }

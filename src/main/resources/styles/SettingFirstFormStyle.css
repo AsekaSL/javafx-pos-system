@@ -1,0 +1,33 @@
+.main-AnchorPane{
+    -fx-background-color: white;
+}
+.add-customer-button{
+    -fx-background-color: #f67f21;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+.sub-anchor-Pane{
+    -fx-background-color: white;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-border-color: #adadad;
+    -fx-border-width: 1px;
+}
+.not-selected-button,.selected-button{
+    -fx-background-color: #e9e9e9;
+    -fx-border-width: 0px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-cursor: hand;
+}
+.selected-button{
+    -fx-background-color: #f67f21;
+    -fx-text-fill: white;
+}
+.text-feild{
+    -fx-border-color: #b8b8b8;
+    -fx-background-color: white;
+    -fx-border-radius: 5px;
+    -fx-background-radius: 5px;
+    -fx-padding:0px 0px 0px 20px;
+}

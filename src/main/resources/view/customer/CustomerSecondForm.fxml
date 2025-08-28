@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="mainAnchorPane" prefHeight="750.0" prefWidth="1001.0" stylesheets="@../../styles/CustomerSecondFormStyle.css" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="lk.saranga.controller.customer.CustomerSecondFormController">
+   <children>
+      <Label fx:id="cusName" layoutX="54.0" layoutY="50.0" text="Add Customer">
+         <font>
+            <Font name="Poppins Medium" size="22.0" />
+         </font>
+      </Label>
+      <AnchorPane layoutX="54.0" layoutY="110.0" prefHeight="633.0" prefWidth="926.0" styleClass="sub-anchor-pane">
+         <children>
+            <Button layoutX="22.0" layoutY="36.0" mnemonicParsing="false" onAction="#btnBackOnAcrion" styleClass="back-button" text="&lt;" textFill="WHITE">
+               <font>
+                  <Font name="Poppins ExtraBold" size="22.0" />
+               </font>
+            </Button>
+            <Label layoutX="381.0" layoutY="303.0" text="Upload Image">
+               <font>
+                  <Font name="Poppins Medium" size="19.0" />
+               </font>
+            </Label>
+            <Label layoutX="42.0" layoutY="352.0" text="Customer ID :">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtCustomerID" layoutX="43.0" layoutY="382.0" prefHeight="32.0" prefWidth="212.0" promptText="Enter ID" styleClass="text-feild" />
+            <Label layoutX="357.0" layoutY="352.0" text="Full Name :">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtCustomerName" layoutX="358.0" layoutY="382.0" prefHeight="32.0" prefWidth="212.0" promptText="Enter Name" styleClass="text-feild" />
+            <Label layoutX="679.0" layoutY="351.0" text="Gender :">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtCustomerGender" layoutX="680.0" layoutY="381.0" prefHeight="32.0" prefWidth="212.0" promptText="Enter Gender" styleClass="text-feild" />
+            <Label layoutX="39.0" layoutY="458.0" text="Phone numeber :">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtCustomerPhoneNumber" layoutX="40.0" layoutY="488.0" prefHeight="32.0" prefWidth="212.0" promptText="Enter Phine number" styleClass="text-feild" />
+            <Label layoutX="354.0" layoutY="458.0" text="Email :">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtCustomerEmail" layoutX="355.0" layoutY="488.0" prefHeight="32.0" prefWidth="212.0" promptText="Enter Email" styleClass="text-feild" />
+            <Label layoutX="676.0" layoutY="457.0" text="Address :">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Label>
+            <TextField fx:id="txtCustomerAddress" layoutX="677.0" layoutY="487.0" prefHeight="32.0" prefWidth="212.0" promptText="Enter Address" styleClass="text-feild" />
+            <Button fx:id="btnSaveCustomer" layoutX="379.0" layoutY="564.0" mnemonicParsing="false" onAction="#btnSaveCustomerOnAction" prefHeight="32.0" prefWidth="167.0" styleClass="back-button" text="Save Customer" textFill="WHITE">
+               <font>
+                  <Font name="Poppins Medium" size="12.0" />
+               </font>
+            </Button>
+            <ImageView fx:id="imgViewCustomer" fitHeight="227.0" fitWidth="219.0" layoutX="340.0" layoutY="71.0" onMouseClicked="#imgViewCustomerOnMouseClicked" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../images/product/Add_image.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>
